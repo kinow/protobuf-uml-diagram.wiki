@@ -6,3 +6,5 @@
 - [ ] `rm -rf dist/ && python setup.py sdist bdist_wheel`
 - [ ] `pip install twine`
 - [ ] `twine upload dist/*`
+- [ ] prepare next release version in `setup.py`
+- [ ] prepare next milestone in github
