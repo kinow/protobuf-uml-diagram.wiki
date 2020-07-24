@@ -1,0 +1,8 @@
+- [ ] pull requests closed?
+- [ ] no issues in the milestone?
+- [ ] changelog done?
+- [ ] build / tests passing?
+- [ ] create tag and push to github
+- [ ] `rm -rf dist/ && python setup.py sdist bdist_wheel`
+- [ ] `pip install twine`
+- [ ] `twine upload dist/*`
