@@ -7,4 +7,5 @@
 - [ ] `pip install twine`
 - [ ] `twine upload dist/*`
 - [ ] prepare next release version in `setup.py`
+- [ ] create new empty changelog entry
 - [ ] prepare next milestone in github
