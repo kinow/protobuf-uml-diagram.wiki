@@ -3,7 +3,7 @@
 - [ ] changelog done?
 - [ ] build / tests passing?
 - [ ] create tag and push to github
-- [ ] `rm -rf dist/ && python setup.py sdist bdist_wheel`
+- [ ] `rm -rf dist/ && pip install wheel && python setup.py sdist bdist_wheel`
 - [ ] `pip install twine`
 - [ ] `twine upload dist/*`
 - [ ] prepare next release version in `setup.py`
