@@ -2,6 +2,7 @@
 - [ ] no issues in the milestone?
 - [ ] changelog done?
 - [ ] build / tests passing?
+- [ ] update `setup.py` version
 - [ ] create tag and push to github
 - [ ] `rm -rf dist/ && pip install wheel && python setup.py sdist bdist_wheel`
 - [ ] `pip install twine`
