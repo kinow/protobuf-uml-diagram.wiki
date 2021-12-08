@@ -6,7 +6,7 @@
 - [ ] create tag and push to github
 - [ ] `rm -rf dist/ && pip install wheel && python setup.py sdist bdist_wheel`
 - [ ] `pip install twine`
-- [ ] `twine --repository protobuf-uml-diagram upload dist/*`
+- [ ] `twine upload --repository protobuf-uml-diagram dist/*`
 - [ ] prepare next release version in `setup.py`
 - [ ] create new empty changelog entry
 - [ ] prepare next milestone in github
